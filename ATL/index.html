@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ATL</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Kleure Atletiek</h1>
+
+<div class="totals">
+    <div class="yellow">Yellow: <span id="yellowTotal">0</span></div>
+    <div class="white">White: <span id="whiteTotal">0</span></div>
+    <div class="black">Black: <span id="blackTotal">0</span></div>
+</div>
+
+<label>
+    Event name (optional)
+    <input type="text" id="eventName">
+</label>
+
+<label class="record">
+    <input type="checkbox" id="recordCheck">
+    Record broken (+2 points to 1st place)
+</label>
+
+<h2>1st Place (10 points)</h2>
+<div class="buttons" data-place="1">
+    <button class="yellow" data-team="yellow">Yellow</button>
+    <button class="white" data-team="white">White</button>
+    <button class="black" data-team="black">Black</button>
+</div>
+
+<h2>2nd Place (5 points)</h2>
+<div class="buttons" data-place="2">
+    <button class="yellow" data-team="yellow">Yellow</button>
+    <button class="white" data-team="white">White</button>
+    <button class="black" data-team="black">Black</button>
+</div>
+
+<h2>3rd Place (2 points)</h2>
+<div class="buttons" data-place="3">
+    <button class="yellow" data-team="yellow">Yellow</button>
+    <button class="white" data-team="white">White</button>
+    <button class="black" data-team="black">Black</button>
+</div>
+
+<button id="saveEvent">Save Event</button>
+<button id="newCompetition" class="reset">New Competition</button>
+
+<button id="toggleEvents">Show Previous Event Results</button>
+
+<table id="eventTable" class="hidden">
+    <thead>
+        <tr>
+            <th>Event</th>
+            <th>1st</th>
+            <th>2nd</th>
+            <th>3rd</th>
+            <th>Delete</th>
+        </tr>
+    </thead>
+    <tbody></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
