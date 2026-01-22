@@ -1,0 +1,84 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 15px;
+    background: #f4f4f4;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+.totals {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 15px;
+}
+
+.totals div {
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.yellow { background: #ffeb3b; }
+.white { background: white; border: 1px solid #ccc; }
+.black { background: black; color: white; }
+
+.buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.buttons button {
+    flex: 1;
+    padding: 10px;
+    border: 2px solid transparent;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+/* RED BORDER WHEN SELECTED */
+.buttons button.selected {
+    border: 2px solid red;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+.record {
+    display: block;
+    margin-bottom: 10px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    font-size: 16px;
+}
+
+.reset {
+    background: #c62828;
+    color: white;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: white;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 6px;
+    text-align: center;
+}
+
+.hidden {
+    display: none;
+}
